@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: mexpe/space-browser
-          ref: dev/cosmic-background-v0.2.3
+          ref: dev/multiscale-navigation-v0.2.4
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
