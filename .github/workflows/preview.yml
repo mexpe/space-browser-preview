@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: mexpe/space-browser
-          ref: dev/astronomical-universe-v0.2.0
+          ref: dev/realistic-galaxies-v0.2.1
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
