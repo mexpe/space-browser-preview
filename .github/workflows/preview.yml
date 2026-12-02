@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: mexpe/space-browser
-          ref: dev/multiscale-navigation-v0.2.4
+          ref: dev/free-navigation-v0.2.4.1
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -70,3 +70,5 @@ jobs:
 # Preview refresh: universe pivot release status
 
 # Retry preview trigger for e119c7d
+
+# Preview: free navigation phase 1
