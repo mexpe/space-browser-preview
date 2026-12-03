@@ -110,3 +110,5 @@ jobs:
 # Preview refresh: cube sphere terrain tiles
 
 # Preview refresh: recursive terrain quadtree
+
+# Preview refresh: deeper terrain and seam normals
