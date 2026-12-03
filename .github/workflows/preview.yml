@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: mexpe/space-browser
-          ref: dev/compact-universe-v0.2.4
+          ref: dev/advanced-planets-v0.2.5
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
