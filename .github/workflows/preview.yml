@@ -108,3 +108,5 @@ jobs:
 # Preview refresh: multiscale crater and ridge relief
 
 # Preview refresh: cube sphere terrain tiles
+
+# Preview refresh: recursive terrain quadtree
