@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: mexpe/space-browser
-          ref: dev/advanced-planets-v0.2.5
+          ref: dev/artificial-life
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -112,3 +112,5 @@ jobs:
 # Preview refresh: recursive terrain quadtree
 
 # Preview refresh: deeper terrain and seam normals
+
+# Preview Genesis lab 35a3343
