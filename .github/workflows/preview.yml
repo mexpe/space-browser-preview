@@ -20,7 +20,7 @@ jobs:
         with:
           repository: mexpe/space-browser
           # Use a full application commit SHA that is already available on GitHub.
-          ref: eac6835d0c7bcf16bd2d46a925c35ee600b1e10d
+          ref: 6bd4d3f36c417c96cd0b344d1d26bb0d2406dd43
           persist-credentials: false
       - name: Record application revision
         run: |
